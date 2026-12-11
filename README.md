@@ -1,5 +1,4 @@
 # CodeAlpha_SudokuSolver
-# CodeAlpha_SudokuSolver
 
 A console-based **Sudoku Solver** developed using C++.
 
